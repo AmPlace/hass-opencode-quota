@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "OpenCode 额度",
+        "description": "填入 OpenCode Go 订阅的 API key（oc_sk_ 开头）。仅用于读取额度，不会存进日志。",
+        "data": {
+          "api_key": "API key"
+        }
+      },
+      "reauth_confirm": {
+        "title": "重新认证 OpenCode",
+        "description": "原来的 API key 已失效（401），请填入新的 key。",
+        "data": {
+          "api_key": "API key"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "API key 无效或被拒绝",
+      "cannot_connect": "无法连接 OpenCode，请稍后重试"
+    },
+    "abort": {
+      "already_configured": "该 key 已配置",
+      "reauth_successful": "重新认证成功"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "额度监控选项",
+        "data": {
+          "interval": "轮询间隔",
+          "low_threshold": "额度紧张阈值"
+        }
+      }
+    }
+  }
+}

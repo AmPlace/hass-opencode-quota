@@ -1,0 +1,12 @@
+{
+  "domain": "opencode_quota",
+  "name": "OpenCode Quota",
+  "codeowners": ["@AmPlace"],
+  "config_flow": true,
+  "documentation": "https://github.com/AmPlace/hass-opencode-quota",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/AmPlace/hass-opencode-quota/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
